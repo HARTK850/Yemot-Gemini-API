@@ -1,0 +1,12 @@
+{
+  "name": "ivr-gemini-vercel",
+  "version": "1.0.0",
+  "description": "Yemot HaMashiach API handler using Gemini on Vercel",
+  "main": "api/ivr.js",
+  "scripts": {
+    "start": "node api/ivr.js"
+  },
+  "dependencies": {
+    "@google/genai": "^0.15.0"
+  }
+}
